@@ -1,0 +1,16 @@
+Metric,Time_Slot,n,Mean,CI_Lower,CI_Upper
+Download,Dawn (3AM),3,45.333,41.539,49.128
+Download,Morning (8AM),3,44.333,39.162,49.504
+Download,Afternoon (2PM),3,44.333,36.348,52.319
+Download,Evening (8PM),3,45.0,40.032,49.968
+Download,Night (11PM),3,44.0,41.516,46.484
+Upload,Dawn (3AM),3,13.0,6.428,19.572
+Upload,Morning (8AM),3,12.0,12.0,12.0
+Upload,Afternoon (2PM),3,12.0,9.516,14.484
+Upload,Evening (8PM),3,12.667,7.496,17.838
+Upload,Night (11PM),3,11.667,8.798,14.535
+Ping,Dawn (3AM),3,18.0,11.428,24.572
+Ping,Morning (8AM),3,21.667,17.872,25.461
+Ping,Afternoon (2PM),3,20.333,15.162,25.504
+Ping,Evening (8PM),3,17.0,3.855,30.145
+Ping,Night (11PM),3,20.333,16.539,24.128

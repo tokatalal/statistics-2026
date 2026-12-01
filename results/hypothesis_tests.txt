@@ -1,0 +1,30 @@
+=== Normality check (Shapiro-Wilk, H0: data is Normal, alpha=0.05) ===
+Download  | Dawn (3AM)       | W=0.964  p=0.6369  Normal OK
+Download  | Morning (8AM)    | W=0.923  p=0.4633  Normal OK
+Download  | Afternoon (2PM)  | W=0.871  p=0.2983  Normal OK
+Download  | Evening (8PM)    | W=1.000  p=1.0000  Normal OK
+Download  | Night (11PM)     | W=1.000  p=1.0000  Normal OK
+Upload    | Dawn (3AM)       | W=0.893  p=0.3631  Normal OK
+Upload    | Afternoon (2PM)  | W=1.000  p=1.0000  Normal OK
+Upload    | Evening (8PM)    | W=0.923  p=0.4633  Normal OK
+Upload    | Night (11PM)     | W=0.750  p=0.0000  NOT normal
+Ping      | Dawn (3AM)       | W=0.893  p=0.3631  Normal OK
+Ping      | Morning (8AM)    | W=0.964  p=0.6369  Normal OK
+Ping      | Afternoon (2PM)  | W=0.923  p=0.4633  Normal OK
+Ping      | Evening (8PM)    | W=0.893  p=0.3631  Normal OK
+Ping      | Night (11PM)     | W=0.964  p=0.6369  Normal OK
+
+=== One-way ANOVA (H0: mean is equal in all time slots) ===
+Download  | F=0.205  p=0.9301  -> Fail to reject H0   [Kruskal-Wallis backup: p=0.8818]
+Upload    | F=0.329  p=0.8521  -> Fail to reject H0   [Kruskal-Wallis backup: p=0.9127]
+Ping      | F=1.242  p=0.3538  -> Fail to reject H0   [Kruskal-Wallis backup: p=0.29]
+
+=== Welch t-test: peak ['Evening (8PM)', 'Night (11PM)'] vs off-peak ['Dawn (3AM)', 'Morning (8AM)', 'Afternoon (2PM)'] ===
+Download  | peak mean=44.50  off-peak mean=44.67  t=-0.177  p=0.862  -> not significant
+Upload    | peak mean=12.17  off-peak mean=12.33  t=-0.202  p=0.8435  -> not significant
+Ping      | peak mean=18.67  off-peak mean=20.00  t=-0.740  p=0.4814  -> not significant
+
+=== Correlation (Pearson) ===
+Ping vs Download: r=-0.684  p=0.004881
+Ping vs Upload: r=-0.609  p=0.016
+Download vs Upload: r=0.511  p=0.05169

@@ -1,0 +1,16 @@
+Event,Time_Slot,Theoretical_Normal,Empirical
+P(Download >= 20),Dawn (3AM),1.0,1.0
+P(Download >= 20),Morning (8AM),1.0,1.0
+P(Download >= 20),Afternoon (2PM),1.0,1.0
+P(Download >= 20),Evening (8PM),1.0,1.0
+P(Download >= 20),Night (11PM),1.0,1.0
+P(Upload >= 5),Dawn (3AM),0.9988,1.0
+P(Upload >= 5),Morning (8AM),1.0,1.0
+P(Upload >= 5),Afternoon (2PM),1.0,1.0
+P(Upload >= 5),Evening (8PM),0.9999,1.0
+P(Upload >= 5),Night (11PM),1.0,1.0
+P(Ping > 100),Dawn (3AM),0.0,0.0
+P(Ping > 100),Morning (8AM),0.0,0.0
+P(Ping > 100),Afternoon (2PM),0.0,0.0
+P(Ping > 100),Evening (8PM),0.0,0.0
+P(Ping > 100),Night (11PM),0.0,0.0
